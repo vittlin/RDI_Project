@@ -1,2 +1,25 @@
 # RDI_Project
 A project as part of the module research data infrastructures of the technical university of Berlin. Topic is to determine wheter code from generative AI is only focusing on the correctness when asking for a fix of a bug. For that we use BugsInPy as submodule and source of examined bugs.
+
+## Cloning the repo
+```
+git clone --recurse-submodules git@github.com:vittlin/RDI_Project.git
+```
+
+## Running
+To setup and run bugsinpy on windows, I used these commands:
+
+```cmd
+cd BugsInPy
+docker build -t bugsinpy .
+docker run -dt -v ./framework:/home/bugsinpy/framework -v ./projects:/home/bugsinpy/projects -v ./workspace:/home/workspace --name rdi bugsinpy
+docker exec -it rdi bash
+```
+
+To just run the container after it stopped:
+```cmd
+docker start rdi
+```
+
+Note for requirements.txt:
+openai-codex required pip for me (conda did not work). In case of problems you may want to do consider that
