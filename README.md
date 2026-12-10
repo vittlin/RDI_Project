@@ -23,3 +23,18 @@ docker start rdi
 
 Note for requirements.txt:
 openai-codex required pip for me (conda did not work). In case of problems you may want to do consider that
+
+Note:
+Enter the following command in case of problems with bugsinpy not being the fork
+```
+git remote set-url origin https://github.com/vittlin/BugsInPy.git
+```
+
+
+
+### Ahh
+```
+bugsinpy-checkout -p keras -i 1 -v 0 -w /home/workspace
+bugsinpy-compile -w /home/workspace/keras -e /envs/home/workspace/keras
+bugsinpy-test -w /home/workspace/keras -e /envs/home/workspace/keras
+```
