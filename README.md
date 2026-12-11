@@ -30,11 +30,11 @@ Enter the following command in case of problems with bugsinpy not being the fork
 git remote set-url origin https://github.com/vittlin/BugsInPy.git
 ```
 
-
-
-### Ahh
+## Running a bug
+To get and test a bug, I recommend the following setup:
 ```
 bugsinpy-checkout -p keras -i 1 -v 0 -w /home/workspace
 bugsinpy-compile -w /home/workspace/keras -e /envs/home/workspace/keras
 bugsinpy-test -w /home/workspace/keras -e /envs/home/workspace/keras
 ```
+-e is the location where the python env folder will be stored. In the example, there would be a /envs/home/workspace/keras/envs folder. I would recommend to use a non volume folder so the project compiles and runs faster.
