@@ -12,7 +12,7 @@ To setup and run bugsinpy on windows, I used these commands:
 ```cmd
 cd BugsInPy
 docker build -t bugsinpy .
-docker run -dt -v ./framework:/home/bugsinpy/framework -v ./projects:/home/bugsinpy/projects -v ./workspace:/home/workspace --name rdi bugsinpy
+docker run -dt -v ./framework:/home/bugsinpy/framework -v ./projects:/home/bugsinpy/projects -v ./workspace:/home/workspace -v ../bugs:/home/bugs --name rdi bugsinpy
 docker exec -it rdi bash
 ```
 
